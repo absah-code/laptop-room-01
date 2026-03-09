@@ -1,0 +1,78 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Laptop-Room</title>
+    <style>
+        body { font-family: Arial; margin: 0; background: #f4f4f4; }
+        header { background: #111; color: white; padding: 15px; text-align: center; }
+        nav { background: #333; padding: 10px; text-align: center; }
+        nav a { color: white; margin: 15px; text-decoration: none; font-weight: bold; }
+        .hero { background: #555; color: white; text-align: center; padding: 100px 20px; }
+        .hero h1 { font-size: 50px; margin: 0; }
+        .btn { background: #ff6600; color: white; padding: 12px 25px; border: none; cursor: pointer; font-size: 18px; }
+        .products { display: flex; justify-content: center; gap: 20px; padding: 40px; }
+        .card { background: white; padding: 20px; width: 250px; box-shadow: 0 0 10px rgba(0,0,0,0.1); text-align: center; }
+        footer { background: #111; color: white; text-align: center; padding: 20px; margin-top: 30px; }
+    </style>/* Hover effect for product cards */
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.3);
+    transition: all 0.3s ease;
+}
+
+/* Hover effect for buttons */
+.btn:hover {
+    background: #ff4500;
+    transition: background 0.3s ease;
+}
+</head>
+<body>
+
+<header>
+    <h1>Laptop-Room</h1>
+</header>
+
+<nav>
+    <a href="#">Home</a>
+    <a href="#">Gaming PCs</a>
+    <a href="#">Office PCs</a>
+    <a href="#">Accessories</a>
+    <a href="#">Contact</a>
+</nav>
+
+<section class="hero">
+    <h1>Powerful PCs for Gaming & Work</h1>
+    <p>High performance computers at affordable prices</p>
+    <button class="btn">Shop Now</button>
+</section>
+
+<section class="products">
+    <div class="card">
+        <h3>Gaming PC</h3>
+        <p>Intel i7 • 16GB RAM • RTX Graphics</p>
+        <p><b>2,375,000.Tsh</b></p>
+        <button class="btn">Buy</button>
+    </div>
+
+    <div class="card">
+        <h3>Office PC</h3>
+        <p>Intel i5 • 8GB RAM • SSD</p>
+        <p><b>1,125,000.Tsh</b></p>
+        <button class="btn">Buy</button>
+    </div>
+
+    <div class="card">
+        <h3>Streaming PC</h3>
+        <p>Ryzen 7 • 32GB RAM • RTX Graphics</p>
+        <p><b>$3,000,000.Tsh</b></p>
+        <button class="btn">Buy</button>
+    </div>
+</section>
+
+<footer>
+    <p>Contact: laptoproom01@gmail.com</p>
+</footer>
+
+</body>
+</html>
